@@ -1,1 +1,25 @@
-Hello
+App interface
+  customer
+  account
+ 
+Customer
+  name;
+  account type;
+  sort code;
+  account number;
+  balance;
+
+methods; addMoney(), drawMoney(), checkBalance(), moveMoney()
+
+  
+  
+
+
+Account
+    type; (three types)
+    name of acc holder;
+    sort code;
+    account number;
+    balance;
+
+   methods; addMoney(), drawMoney(), checkBalance(), moveMoney()
